@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,Tenure,Usage_Frequency,Support_Calls,Payment_Delay,Subscription_Type,Contract_Length,Total_Spend,Last_Interaction,Churn
+30001,61,Male,29,3,5,21,Standard,Monthly,249,11,True
+30002,61,Male,28,15,3,17,Premium,Monthly,675,15,False
+30003,55,Female,29,28,1,11,Basic,Monthly,962,8,False
+30004,48,Male,1,14,9,2,Standard,Quarterly,420,4,False
+30005,28,Female,5,20,7,7,Basic,Annual,915,11,False
+30006,49,Male,2,25,6,2,Premium,Quarterly,359,22,False
+30007,33,Male,56,13,8,5,Premium,Monthly,581,25,False
+30008,23,Male,28,5,8,11,Premium,Annual,794,6,False
+30009,23,Male,39,23,6,30,Basic,Quarterly,276,15,True
+30010,28,Male,58,12,9,17,Standard,Monthly,192,13,True

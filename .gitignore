@@ -1,0 +1,6 @@
+logs/
+Assignment/Logs/
+Assignment/SrcCode/mlruns
+Assignment/.dvc
+Assignment/SrcCode/lib/__pycache__
+dags/__pycache__
